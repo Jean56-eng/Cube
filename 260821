@@ -1,0 +1,42 @@
+index.html
+<!DOCTYPE html>
+<html>
+
+<body style="text-align:center;">
+
+<h1>Cube Vert</h1>
+
+<div id="cube"
+style="
+width:100px;
+height:100px;
+background:green;
+margin:auto;">
+</div>
+
+<br>
+
+<button onclick="nourrir()">
+Nourrir
+</button>
+
+<script>
+
+let taille = 100;
+
+function nourrir(){
+
+taille += 10;
+
+document.getElementById("cube").style.width =
+taille + "px";
+
+document.getElementById("cube").style.height =
+taille + "px";
+
+}
+
+</script>
+
+</body>
+</html>
